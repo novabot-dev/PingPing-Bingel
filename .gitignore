@@ -1,0 +1,11 @@
+node_modules/
+clips/
+logs/
+.env
+*.log
+__pycache__/
+caddy/
+*.bak*
+*.bak-*
+_phonecompare/
+.DS_Store
